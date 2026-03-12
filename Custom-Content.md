@@ -28,7 +28,7 @@ Like the register function, the override must be made in the main source file of
 (The override function has not been tested and may not work)
 
 # Common Contexts
-# EssentialContext
+## EssentialContext
 Contains:
 - Block Position - pos
 - WorldChunk - chunk
