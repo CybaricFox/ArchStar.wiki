@@ -1,8 +1,8 @@
 # Energy Networking
-Machines fall into 3 categories: CONSUMER, PRODUCER, and STORAGE.
-Consumers consume energy. (Machines)
-Producers produce energy. (Generators)
-Storage holds energy. (Capacitors)
+Machines fall into 3 categories: 
+- CONSUMER - Consumes Energy (Machines)
+- PRODUCER - Produces Energy (Generators)
+- STORAGE - Holds Energy (Capacitors)
 
 All energy components contain an EnergyBehaviour object that implements an IEnergyRunnable.
 Through this, all machines can be given unique processing instructions when run() is called.
