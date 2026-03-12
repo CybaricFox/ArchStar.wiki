@@ -1,4 +1,4 @@
-##Energy Networking
+## Energy Networking
 Machines fall into 3 categories: CONSUMER, PRODUCER, and STORAGE.
 Consumers consume energy. (Machines)
 Producers produce energy. (Generators)
@@ -8,11 +8,11 @@ All energy components contain an EnergyBehaviour object that implements an IEner
 Through this, all machines can be given unique processing instructions when run() is called.
 Behaviour is set when the energy component is added to the entity. While it can technically be changed during runtime, it is not recommended.
 
-#Creating A New Behaviour
+# Creating A New Behaviour
 To create a new behaviour, create a new class that extends EnergyBehaviour and override the run function.
 Place your custom code inside the run function and do not call super.
 
-#Registering Your Custom Behaviour
+# Registering Your Custom Behaviour
 Behaviours are registered during startup using the EnergyBehaviorRegistry.
 Every machine must map its id to the behaviour class it uses. If a machine does not have a proper mapping, the game will crash.
 To register a custom behaviour, go into your main plugin source file and call:
@@ -21,14 +21,14 @@ EnergyBehaviourRegistry.register(YourBlockId, YourBehaviourClass::new);
 
 The energy component will automatically set its behaviour when it is loaded in.
 
-#Override Prior Behaviour
+# Override Prior Behaviour
 The registry also contains the override function to replace an entry in the registry.
 This is useful if your mod changes how a certain machine behaves.
 Like the register function, the override must be made in the main source file of your mod.
 (The override function has not been tested and may not work)
 
-##Common Contexts
-#EssentialContext
+## Common Contexts
+# EssentialContext
 Contains:
 Block Position - pos
 WorldChunk - chunk
