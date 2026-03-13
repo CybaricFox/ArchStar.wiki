@@ -29,6 +29,14 @@ This is useful if your mod changes how a certain machine behaves.
 Like the register function, the override must be made in the main source file of your mod.
 (The override function has not been tested and may not work)
 
+# Built-In Behaviours
+## CommonConsumer
+As the name implies, this behaviour is the most commonly used behaviour of all consumers. It simply checks if its energy buffer is full, and makes a WITHDRAW request to its network if it is not.
+## CommonFueledProducer
+This behaviour is the most commonly used behaviour of all producers. It checks for fuel status from the fuel component, increases its energy buffer based on that information, and then decrements the timer. In a future update, it will also make a SEND request to the network in order to fill storages.
+## CommonChargableStorage
+While not yet implemented, common chargable storage will be the most commonly used behaviour for storages that can charge items. 
+
 # Common Contexts
 ## EssentialContext
 Contains:
