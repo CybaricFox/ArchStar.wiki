@@ -1,4 +1,6 @@
 # Energy Networking
+This applies to alpha0.2.1 and onward
+
 Machines fall into 3 categories: 
 - CONSUMER - Consumes Energy (Machines)
 - PRODUCER - Produces Energy (Generators)
