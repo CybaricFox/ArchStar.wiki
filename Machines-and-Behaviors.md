@@ -61,4 +61,4 @@ For Example:
     }
 
 The UI elements that are generated are the ChargerUI, EnergyUI, and OutputUI in that order.
-Additionally, the CommonUI uses a Globally assigned builder to update the UI. You should NEVER send a uiBuilder when using CommonUI. Always assign changes to the globalBuilder! The globalBuilder is automatically sent at the start of the game tick and immediately reset, ensuring it is always available.
+Additionally, the CommonUI uses a Globally assigned builder to update the UI. You should NEVER send a uiBuilder when using CommonPage! Always assign changes to the globalBuilder! The globalBuilder is automatically sent at the start of the game tick and immediately reset, ensuring it is always available.
