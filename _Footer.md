@@ -1,0 +1,1 @@
+This wiki mainly contains information on adding custom content. There is a short section about progression, but eventually the information will be contained in the mod itself.
