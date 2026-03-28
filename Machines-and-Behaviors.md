@@ -40,7 +40,7 @@ Machines use the OpenMachineInteraction class to open a ui page. The interaction
 CommonPage handles nearly all of the work for generating the page. The main purpose of the derived page classes is to determine what UI elements to generate in the main container and in what order they should be generated.
 
 For Example:
-        ChargerComponent chargerComponent = blockRef.getStore().getComponent(blockRef, ChargerComponent.getComponentType());
+ChargerComponent chargerComponent = blockRef.getStore().getComponent(blockRef, ChargerComponent.getComponentType());
         addUI("Charger", chargerComponent);
         enableItemGridEventBindings(uiEventBuilder, "Charger");
 
