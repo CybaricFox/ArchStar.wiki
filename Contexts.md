@@ -1,3 +1,5 @@
+This applies to **alpha0.3.2** and onward
+
 A context is a small class that contains a collection of data. The purpose of these classes is to simplify moving data around. Contexts will usually contain an isValid variable to determine if the context was created successfully or not.
 
 # Built-In Contexts
