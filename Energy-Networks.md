@@ -1,5 +1,5 @@
 # Energy Networking
-This applies to **alpha0.2.1** and onward
+This applies to **alpha0.3.2** and onward
 
 Machines fall into 3 categories: 
 - CONSUMER - Consumes Energy (Machines)
