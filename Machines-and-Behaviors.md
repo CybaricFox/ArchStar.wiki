@@ -33,3 +33,20 @@ As the name implies, this behavior is the most commonly used behavior of all con
 This behavior is the most commonly used behavior of all producers. It checks for fuel status from the fuel component, increases its energy buffer based on that information, and then decrements the timer. Additionally, it will make a SEND request to the network in order to send any excess energy to any available storage machines.
 ## CommonChargableStorage
 The most commonly used behavior for energy storage machines. This behavior allows storages to charge chargable items.
+
+# Machine UI
+Machine Behavior contains a class reference to a derived class of CommonPage. This section will assume you are trying to use CommonPage.
+Machines use the OpenMachineInteraction class to open a ui page. The interaction will open the page assigned to the pageRef variable.
+CommonPage handles nearly all of the work for generating the page. The main purpose of the derived page classes is to determine what UI elements to generate in the main container and in what order they should be generated.
+
+For Example:
+        ChargerComponent chargerComponent = blockRef.getStore().getComponent(blockRef, ChargerComponent.getComponentType());
+        addUI("Charger", chargerComponent);
+        enableItemGridEventBindings(uiEventBuilder, "Charger");
+
+        addEnergyUI(ref);
+
+        OutputComponent outputComponent = blockRef.getStore().getComponent(blockRef, OutputComponent.getComponentType());
+        addUI("Output", outputComponent);
+The UI elements that are generated are the ChargerUI, EnergyUI, and OutputUI in that order.
+Additionally, the CommonUI uses a Globally assigned builder to update the UI. You should NEVER send a uiBuilder when using CommonUI. Always assign changes to the globalBuilder! The globalBuilder is automatically sent at the start of the game tick and immediately reset, ensuring it is always available.
