@@ -40,7 +40,14 @@ Machines use the OpenMachineInteraction class to open a ui page. The interaction
 CommonPage handles nearly all of the work for generating the page. The main purpose of the derived page classes is to determine what UI elements to generate in the main container and in what order they should be generated.
 
 For Example:
-ChargerComponent chargerComponent = blockRef.getStore().getComponent(blockRef, ChargerComponent.getComponentType());
+
+@Override
+    public void build(@Nonnull Ref<EntityStore> ref, @Nonnull UICommandBuilder uiCommandBuilder, @Nonnull UIEventBuilder uiEventBuilder, @Nonnull Store<EntityStore> store) {
+        super.build(ref, uiCommandBuilder, uiEventBuilder, store);
+
+        Ref<ChunkStore> blockRef = ArchLibrary.getBlockEntity(ref.getStore().getExternalData().getWorld(), pos);
+
+        ChargerComponent chargerComponent = blockRef.getStore().getComponent(blockRef, ChargerComponent.getComponentType());
         addUI("Charger", chargerComponent);
         enableItemGridEventBindings(uiEventBuilder, "Charger");
 
@@ -48,5 +55,10 @@ ChargerComponent chargerComponent = blockRef.getStore().getComponent(blockRef, C
 
         OutputComponent outputComponent = blockRef.getStore().getComponent(blockRef, OutputComponent.getComponentType());
         addUI("Output", outputComponent);
+
+        globalBuilder = null;
+        isValid = true;
+    }
+
 The UI elements that are generated are the ChargerUI, EnergyUI, and OutputUI in that order.
 Additionally, the CommonUI uses a Globally assigned builder to update the UI. You should NEVER send a uiBuilder when using CommonUI. Always assign changes to the globalBuilder! The globalBuilder is automatically sent at the start of the game tick and immediately reset, ensuring it is always available.
