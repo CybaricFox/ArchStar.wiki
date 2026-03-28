@@ -36,13 +36,3 @@ As the name implies, this behaviour is the most commonly used behaviour of all c
 This behaviour is the most commonly used behaviour of all producers. It checks for fuel status from the fuel component, increases its energy buffer based on that information, and then decrements the timer. In a future update, it will also make a SEND request to the network in order to fill storages.
 ## CommonChargableStorage
 While not yet implemented, common chargable storage will be the most commonly used behaviour for storages that can charge items. 
-
-# Common Contexts
-## EssentialContext
-Contains:
-- Block Position - pos
-- WorldChunk - chunk
-- World - world
-- BlockStateInfo - info
-
-EssentialContext is used almost everywhere as it's vital to obtaining Block Entities from ArchLibrary. It contains most of the data you need to get any information from the block entity such as components, states, and the block type.
