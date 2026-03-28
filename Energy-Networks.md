@@ -1,9 +1,10 @@
 This applies to **alpha0.3.2** and onward
 
-# Energy Networking
+They are each stored in seperate sets in order to control the order in which they are processed.
+Energy networks determine what machines are connected to what machines for the purposes of energy transfer.
+The network mostly handles itself. Just add an EnergyComponent to your block entity and no other work should be necessary for it to connect to a connected network (Assuming you connected it to a machine or cable).
 
-Machines fall into 3 categories: 
+For reference, Machines fall into 3 categories: 
 - CONSUMER - Consumes Energy (Machines)
 - PRODUCER - Produces Energy (Generators)
 - STORAGE - Holds Energy (Capacitors)
-
