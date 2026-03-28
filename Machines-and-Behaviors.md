@@ -1,3 +1,4 @@
+This applies to **alpha0.3.2** and onward
 
 # Overview
 All machines contain a machine behavior component. These components store a MachineBehvaior object.
@@ -27,8 +28,8 @@ Like the register function, the override must be made in the main source file of
 
 # Built-In Behaviors
 ## CommonConsumer
-As the name implies, this behaviour is the most commonly used behaviour of all consumers. It simply checks if its energy buffer is full, and makes a WITHDRAW request to its network if it is not.
+As the name implies, this behavior is the most commonly used behavior of all consumers. It simply checks if its energy buffer is full, and makes a WITHDRAW request to its network if it is not.
 ## CommonFueledProducer
-This behaviour is the most commonly used behaviour of all producers. It checks for fuel status from the fuel component, increases its energy buffer based on that information, and then decrements the timer. In a future update, it will also make a SEND request to the network in order to fill storages.
+This behavior is the most commonly used behavior of all producers. It checks for fuel status from the fuel component, increases its energy buffer based on that information, and then decrements the timer. Additionally, it will make a SEND request to the network in order to send any excess energy to any available storage machines.
 ## CommonChargableStorage
-While not yet implemented, common chargable storage will be the most commonly used behaviour for storages that can charge items. 
+The most commonly used behavior for energy storage machines. This behavior allows storages to charge chargable items.
