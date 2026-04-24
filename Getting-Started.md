@@ -24,7 +24,7 @@ Conveyor exporters export items into the block it faces.
 Ancient Salt Ore can be found underground in zone 2.
 Tin ore can be found anywhere underground.
 
-#Drills and Batteries
+## Drills and Batteries
 Batteries require sodium to craft and store power. They will recharge the item in your main hand as it is used.
 Drills are alternate versions of pickaxes. Their durability bar is treated as a power bar.
 Drills and batteries can both be recharged at the capacitor. It is recommended to make a capacitor first before making a drill because of this.
