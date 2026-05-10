@@ -14,9 +14,21 @@ Place your custom code inside the run function and then register your behavior.
 ## Registering Your Custom Behavior
 Behaviors are registered during startup using the MachineBehaviorRegistry.
 Every machine must map its id to the behavior class it uses. If a machine does not have a proper mapping, the game will crash.
-To register a custom behavior, go into your main plugin source file and call:
+To register a custom behavior class, use the registerBaseBehavior function:
+<img width="1109" height="26" alt="image" src="https://github.com/user-attachments/assets/6f7d3379-0e70-4291-bd2f-8c438c4678d5" />
+The ids used in this function must be the same. This function registers the existence of your class to the registry.
+In order for a machine to use a behavior, it must either be registered in Java or Json. Json is recommended as it allows developers to more easily configure the mod.
 
-MachineBehaviourRegistry.register(YourBlockId, YourBehaviourClass::new);
+**Json**
+Machine json's can be found at Server/ArchStarCustom/Machines/Items
+<img width="304" height="158" alt="image" src="https://github.com/user-attachments/assets/5b446fc1-3387-4509-b5e8-51a0aa5da7ef" />
+itemId is the id of the machine.
+behaviorId is the id of the behavior it expects to use.
+upgrades contains a list of upgrade ids that the machine can use.
+
+**Java**
+The registerMachine function can be called to register a machine to a behavior.
+<img width="786" height="37" alt="image" src="https://github.com/user-attachments/assets/0f8e34d9-c4de-4a99-845f-c04bcac7640e" />
 
 The machine component will automatically set its behavior when it is loaded in.
 
