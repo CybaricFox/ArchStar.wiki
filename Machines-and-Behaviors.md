@@ -20,7 +20,7 @@ The ids used in this function must be the same. This function registers the exis
 In order for a machine to use a behavior, it must either be registered in Java or Json. Json is recommended as it allows developers to more easily configure the mod.
 
 **Json**
-Machine json's can be found at Server/ArchStarCustom/Machines/Items
+Machine json's can be found at Server/ArchStarCustom/Machines/Items\n
 <img width="304" height="158" alt="image" src="https://github.com/user-attachments/assets/5b446fc1-3387-4509-b5e8-51a0aa5da7ef" />
 itemId is the id of the machine.
 behaviorId is the id of the behavior it expects to use.
