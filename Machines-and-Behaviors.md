@@ -66,6 +66,7 @@ Upgrades work similarly to machine behaviors. To create a new upgrade, create a 
 
 Both functions are abstract and are required to be defined in your custom upgrade class.
 There is also a parse function as well. This function is used to decode json data into an upgrade instance. Every upgrade must define this function as well.
+
 Example parse function:
 <img width="831" height="579" alt="image" src="https://github.com/user-attachments/assets/8d37d01c-93cc-4600-9c8e-1167696cd357" />
 ## Registering An Upgrade Class
