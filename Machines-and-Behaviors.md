@@ -23,6 +23,7 @@ In order for a machine to use a behavior, it must either be registered in Java o
 Machine json's can be found at Server/ArchStarCustom/Machines/Items
 
 <img width="304" height="158" alt="image" src="https://github.com/user-attachments/assets/5b446fc1-3387-4509-b5e8-51a0aa5da7ef" />
+
 itemId is the id of the machine.
 behaviorId is the id of the behavior it expects to use.
 upgrades contains a list of upgrade ids that the machine can use.
