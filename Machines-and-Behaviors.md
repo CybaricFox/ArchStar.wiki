@@ -37,10 +37,7 @@ The registerMachine function can be called to register a machine to a behavior.
 The machine component will automatically set its behavior when it is loaded in.
 
 ## Override Prior Behavior
-The registry also contains the override function to replace an entry in the registry.
-This is useful if your mod changes how a certain machine behaves.
-Like the register function, the override must be made in the main source file of your mod.
-(The override function has not been tested and may not work as expected)
+As of 0.4.0, the override function is now built into registration. Asset Packs created from the asset editor will be prioritized over the jsons in jar files. Custom jars json files will be prioritized over the json files in ArchStar's jar.
 
 # Built-In Behaviors
 ## CommonConsumer
