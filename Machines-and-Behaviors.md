@@ -20,6 +20,7 @@ The ids used in this function must be the same. This function registers the exis
 In order for a machine to use a behavior, it must either be registered in Java or Json. Json is recommended as it allows developers to more easily configure the mod.
 
 **Json**
+
 Machine json's can be found at Server/ArchStarCustom/Machines/Items
 
 <img width="304" height="158" alt="image" src="https://github.com/user-attachments/assets/5b446fc1-3387-4509-b5e8-51a0aa5da7ef" />
@@ -29,6 +30,7 @@ behaviorId is the id of the behavior it expects to use.
 upgrades contains a list of upgrade ids that the machine can use.
 
 **Java**
+
 The registerMachine function can be called to register a machine to a behavior.
 <img width="786" height="37" alt="image" src="https://github.com/user-attachments/assets/0f8e34d9-c4de-4a99-845f-c04bcac7640e" />
 
