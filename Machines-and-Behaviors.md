@@ -58,3 +58,48 @@ For Example:
 <img width="1381" height="406" alt="image" src="https://github.com/user-attachments/assets/408e7da9-059d-4f79-8403-01fa92ead9f2" />
 The UI elements that are generated are the ChargerUI, EnergyUI, and OutputUI in that order.
 Additionally, CommonPage uses a Globally assigned builder to update the UI. You should NEVER send a uiBuilder when using CommonPage! Always assign changes to the globalBuilder! The globalBuilder is automatically sent at the start of the game tick and immediately reset, ensuring it is always available.
+
+# Machine Upgrades
+Upgrades work similarly to machine behaviors. To create a new upgrade, create a derived class of BaseUpgrade. As of current, upgrades will activate when they are purchased and when they are uninstalled.
+* The onPurchase function is called when an upgrade is installed.
+* The onUnistall function is called when an upgrade is uninstalled.
+Both functions are abstract and are required to be defined in your custom upgrade class.
+There is also a parse function as well. This function is used to decode json data into an upgrade instance. Every upgrade must define this function as well.
+Example parse function:
+<img width="831" height="579" alt="image" src="https://github.com/user-attachments/assets/8d37d01c-93cc-4600-9c8e-1167696cd357" />
+## Registering An Upgrade Class
+Similarly to machine behaviors, upgrades must be registered via the upgrade registries registerBaseUpgrade function.
+<img width="862" height="26" alt="image" src="https://github.com/user-attachments/assets/9d011165-a74e-4729-a9ba-c8072be0dc9f" />
+
+However, unlike machine behvaiors, upgrades must be loaded seperately. This is done through the loadAsset function.
+<img width="415" height="30" alt="image" src="https://github.com/user-attachments/assets/fe1778ef-ae1a-421d-bcc6-994be22d5d0b" />
+
+ArchStar automatically handles loading all upgrade json files. These files also work in the same priority order of Packs->Custom Jars->ArchStar. You only need to tell ArchStar when it's safe to load upgrades that use your class (AKA when the registry knows the existence of your upgrade class).
+
+## Registering Custom Upgrades
+Once your custom class is registered, you can now describe instance of your class. This can be done through json or java.
+
+*Json*
+Upgrade files are stored in Server/ArchStarCustom/Machines/Upgrades.
+
+<img width="471" height="316" alt="image" src="https://github.com/user-attachments/assets/367ca0f9-15f5-4379-b00d-f7f61ef03aa8" />
+
+* baseUpgradeId is the id that was used when the class was registered.
+* id is the id of the upgrade instance
+* name is the name of the upgrade that will be displayed in the ui.
+* desc is the description used in the tooltip.
+* iconPath is the path to the upgrades icon in Common.
+* items is a list of itemIds and quantities. These dictate the cost of installing this upgrade.
+* Note that additional attributes can be set if you've setup parse to accept them. ConversionId is an additional attribute that tells the conversion upgrade what item to convert to. Other upgrades will ignore this attribute if given.
+
+*Java*
+Here is a commented example of the same upgrade instance in Java.
+
+<img width="711" height="298" alt="image" src="https://github.com/user-attachments/assets/35d4aac4-0ba7-4480-a2c1-de4648a89089" />
+
+## Setting up machine behaviors to accept upgrades
+This is covered in the machine behaviors section. The Json file for behaviors contains an upgrades attribute. Simply add the id of your upgrade instance to the list and the rest is handled automatically. If you wish to use Java to assign upgrades, use the registerItem function.
+<img width="807" height="24" alt="image" src="https://github.com/user-attachments/assets/80c9e609-757e-4be1-8ee3-e692e71605d4" />
+
+
+
