@@ -73,10 +73,10 @@ Example parse function:
 Similarly to machine behaviors, upgrades must be registered via the upgrade registries registerBaseUpgrade function.
 <img width="862" height="26" alt="image" src="https://github.com/user-attachments/assets/9d011165-a74e-4729-a9ba-c8072be0dc9f" />
 
-However, unlike machine behvaiors, upgrades must be loaded seperately. This is done through the loadAsset function.
+However, unlike machine behvaiors, upgrades must be loaded seperately. This is done through the loadAssets function.
 <img width="415" height="30" alt="image" src="https://github.com/user-attachments/assets/fe1778ef-ae1a-421d-bcc6-994be22d5d0b" />
 
-ArchStar automatically handles loading all upgrade json files. These files also work in the same priority order of Packs->Custom Jars->ArchStar. You only need to tell ArchStar when it's safe to load upgrades that use your class (AKA when the registry knows the existence of your upgrade class).
+ArchStar automatically handles loading all upgrade json files. These files also work in the same priority order of Packs->Custom Jars->ArchStar. You only need to tell ArchStar when it's safe to load upgrades that use your class (AKA when the registry knows the existence of your upgrade class). Make sure to use the bae upgrades id you used when registering the upgrade.
 
 ## Registering Custom Upgrades
 Once your custom class is registered, you can now describe instance of your class. This can be done through json or java.
