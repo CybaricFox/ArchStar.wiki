@@ -81,7 +81,8 @@ ArchStar automatically handles loading all upgrade json files. These files also 
 ## Registering Custom Upgrades
 Once your custom class is registered, you can now describe instance of your class. This can be done through json or java.
 
-*Json*
+**Json**
+
 Upgrade files are stored in Server/ArchStarCustom/Machines/Upgrades.
 
 <img width="471" height="316" alt="image" src="https://github.com/user-attachments/assets/367ca0f9-15f5-4379-b00d-f7f61ef03aa8" />
@@ -94,7 +95,8 @@ Upgrade files are stored in Server/ArchStarCustom/Machines/Upgrades.
 * items is a list of itemIds and quantities. These dictate the cost of installing this upgrade.
 * Note that additional attributes can be set if you've setup parse to accept them. ConversionId is an additional attribute that tells the conversion upgrade what item to convert to. Other upgrades will ignore this attribute if given.
 
-*Java*
+**Java**
+
 Here is a commented example of the same upgrade instance in Java.
 
 <img width="711" height="298" alt="image" src="https://github.com/user-attachments/assets/35d4aac4-0ba7-4480-a2c1-de4648a89089" />
