@@ -44,8 +44,10 @@ As of 0.4.0, the override function is now built into registration. Asset Packs c
 As the name implies, this behavior is the most commonly used behavior of all consumers. It simply checks if its energy buffer is full, and makes a WITHDRAW request to its network if it is not.
 ## CommonFueledProducer
 This behavior is the most commonly used behavior of all producers. It checks for fuel status from the fuel component, increases its energy buffer based on that information, and then decrements the timer. Additionally, it will make a SEND request to the network in order to send any excess energy to any available storage machines.
-## CommonChargableStorage
+## CommonCapacitor
 The most commonly used behavior for energy storage machines. This behavior allows storages to charge chargable items.
+## UpgradeStation
+The behavior used by the upgrade station (yes, it's coded as a machine). Does nothing but it's needed to use the machine ui.
 
 # Machine UI
 Machine Behavior contains a class reference to a derived class of CommonPage. This section will assume you are trying to use CommonPage.
