@@ -63,6 +63,7 @@ Additionally, CommonPage uses a Globally assigned builder to update the UI. You 
 Upgrades work similarly to machine behaviors. To create a new upgrade, create a derived class of BaseUpgrade. As of current, upgrades will activate when they are purchased and when they are uninstalled.
 * The onPurchase function is called when an upgrade is installed.
 * The onUnistall function is called when an upgrade is uninstalled.
+
 Both functions are abstract and are required to be defined in your custom upgrade class.
 There is also a parse function as well. This function is used to decode json data into an upgrade instance. Every upgrade must define this function as well.
 Example parse function:
